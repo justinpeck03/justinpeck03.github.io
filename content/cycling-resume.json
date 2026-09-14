@@ -39,6 +39,10 @@
   ],
   "top_results": [
     {
+      "placing": "3rd",
+      "race": "2026 Downieville Classic"
+    },
+    {
       "placing": "9th",
       "race": "2026 US MTB Nationals Elite XCO"
     },
@@ -49,10 +53,6 @@
     {
       "placing": "5th",
       "race": "2026 BC Bike Stage Race"
-    },
-    {
-      "placing": "3rd",
-      "race": "2026 Downieville Classic"
     },
     {
       "placing": "1st",
@@ -82,6 +82,24 @@
   "schedule": {
     "heading": "Race Calendar - Key Events",
     "events": [
+      {
+        "subheading": "2026"
+      },
+      {
+        "month": "September",
+        "dates": "20",
+        "event": "Soldier Hollow UCI World Cup XCO",
+        "location": "Midway, Utah"
+      },
+      {
+        "month": "October",
+        "dates": "4",
+        "event": "Lake Placid UCI World Cup XCO",
+        "location": "Lake Placid, New York"
+      },
+      {
+        "subheading": "2027"
+      },
       {
         "month": "January",
         "dates": "31",
@@ -165,18 +183,6 @@
         "dates": "18",
         "event": "Chequamegon MTB Festival",
         "location": "Hayward, Wisconsin"
-      },
-      {
-        "month": "September",
-        "dates": "20",
-        "event": "Soldier Hollow UCI World Cup XCO",
-        "location": "Midway, Utah"
-      },
-      {
-        "month": "October",
-        "dates": "4",
-        "event": "Lake Placid UCI World Cup XCO",
-        "location": "Lake Placid, New York"
       },
       {
         "month": "September – October",
@@ -1493,6 +1499,14 @@
   ],
   "instagram_grid": [
     {
+      "img": "assets/images/cycling/instagram/ig-13.jpg",
+      "link": "https://www.instagram.com/p/DdCVAUjlAl0/"
+    },
+    {
+      "img": "assets/images/cycling/instagram/ig-14.jpg",
+      "link": "https://www.instagram.com/p/Db31ykBkjLH/"
+    },
+    {
       "img": "assets/images/cycling/instagram/ig-01.jpg",
       "link": "https://www.instagram.com/p/DbDwINeEdEU/"
     },
@@ -1539,6 +1553,14 @@
     {
       "img": "assets/images/cycling/instagram/ig-12.jpg",
       "link": "https://www.instagram.com/p/DWacNzxjZW3/"
+    },
+    {
+      "img": "assets/images/cycling/instagram/ig-15.jpg",
+      "link": "https://www.instagram.com/p/DVnJKSJDfxS/"
+    },
+    {
+      "img": "assets/images/cycling/instagram/ig-16.jpg",
+      "link": "https://www.instagram.com/p/DUcdyzRlNTz/"
     }
   ],
   "external_links": [

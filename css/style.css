@@ -964,6 +964,18 @@ a {
   margin: 0;
   padding: 0;
 }
+
+/* Year subheading within the race calendar */
+.sch-year {
+  margin: 30px 0 4px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+.sch-year:first-child {
+  margin-top: 0;
+}
 .sch {
   display: grid;
   grid-template-columns: 130px 1fr 1fr;

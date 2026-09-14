@@ -151,6 +151,9 @@
     if (!sched) return "";
     const rows = (sched.events || [])
       .map(function (e) {
+        if (e.subheading) {
+          return '<li class="sch-year">' + esc(e.subheading) + "</li>";
+        }
         if (e.note) {
           return (
             '<li class="sch"><span class="sch__date">' +
