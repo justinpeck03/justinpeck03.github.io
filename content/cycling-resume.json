@@ -51,6 +51,10 @@
       "race": "2026 BC Bike Stage Race"
     },
     {
+      "placing": "3rd",
+      "race": "2026 Downieville Classic"
+    },
+    {
       "placing": "1st",
       "race": "2025 Collegiate MTB XCO & Omnium"
     },
@@ -76,97 +80,91 @@
     }
   ],
   "schedule": {
-    "heading": "2026 Schedule - Key Events",
+    "heading": "Race Calendar - Key Events",
     "events": [
       {
-        "month": "February",
-        "dates": "22-25",
-        "event": "Tropical Mountain Bike Challenge",
-        "location": "Salinas, Puerto Rico"
+        "month": "January",
+        "dates": "31",
+        "event": "Low Gap Grasshopper",
+        "location": "Ukiah, California"
       },
       {
         "month": "February",
-        "dates": "28-1",
-        "event": "Puerto Rico MTB Cup",
-        "location": "Rincón, Puerto Rico"
+        "dates": "6",
+        "event": "Rock Cobler Gravel",
+        "location": "Bakersfield, California"
+      },
+      {
+        "month": "February",
+        "dates": "28",
+        "event": "Huffmaster Grasshopper",
+        "location": "Sonoma County, California"
       },
       {
         "month": "March",
-        "dates": "18-21",
-        "event": "US Pro Cup Arkansas",
-        "location": "Fayetteville, Arkansas"
+        "dates": "20",
+        "event": "King Ridge Grasshopper",
+        "location": "Bodega Bay, California"
       },
       {
         "month": "April",
-        "dates": "10-11",
-        "event": "US Pro Cup Vail Lake",
-        "location": "Temecula, California"
+        "dates": "10",
+        "event": "Grasshopper MTB",
+        "location": "TBD"
       },
       {
         "month": "April",
-        "dates": "19",
-        "event": "Sea Otter Fuego XC",
+        "dates": "15-18",
+        "event": "Sea Otter Classic",
         "location": "Monterey, California"
       },
       {
-        "month": "May",
-        "dates": "2-4",
-        "event": "Moab Rocks MTB Stage Race",
-        "location": "Moab, Utah"
+        "month": "April",
+        "dates": "24",
+        "event": "Levi’s Gran Fondo",
+        "location": "Windsor, California"
       },
       {
         "month": "May",
-        "dates": "9",
-        "event": "Grand Junction Rides and Vibes",
-        "location": "Grand Junction, Colorado"
+        "dates": "1-2",
+        "event": "Whiskey Off-Road",
+        "location": "Prescott, Arizona"
       },
       {
         "month": "May",
-        "dates": "16",
-        "event": "Stetina’s Paydirt",
-        "location": "Carson City, Nevada"
-      },
-      {
-        "month": "May",
-        "dates": "23-29",
+        "dates": "23-28",
         "event": "BC Bike Race",
-        "location": "Vancouver Island, British Columbia"
+        "location": "Squamish, British Columbia"
       },
       {
         "month": "June",
-        "dates": "14",
-        "event": "Leogang UCI World Cup XCO",
-        "location": "Leogang, Austria"
-      },
-      {
-        "month": "June",
-        "dates": "21",
-        "event": "Lenzerheide UCI World Cup XCO",
-        "location": "Lenzerheide, Switzerland"
+        "dates": "TBD",
+        "event": "UCI MTB World Cup Block",
+        "location": "Europe"
       },
       {
         "month": "July",
-        "dates": "5",
-        "event": "La Thuile UCI World Cup XCO",
-        "location": "La Thuile, Italy"
-      },
-      {
-        "month": "July",
-        "dates": "12",
-        "event": "Andorra UCI World Cup XCO",
-        "location": "Pal Arinsal, Andorra"
-      },
-      {
-        "month": "July",
-        "dates": "16-18",
-        "event": "US Mountain Bike Nationals",
+        "dates": "11-18",
+        "event": "US MTB Nationals Marathon and XCO",
         "location": "Roanoke, Virginia"
       },
       {
-        "month": "August",
-        "dates": "8-9",
+        "month": "July",
+        "dates": "31-1",
         "event": "Downieville Classic",
         "location": "Downieville, California"
+      },
+      {
+        "month": "August",
+        "dates": "15-20",
+        "event": "Breck Epic",
+        "location": "Breckenridge, Colorado"
+      },
+      {
+        "month": "September",
+        "dates": "18",
+        "event": "Chequamegon MTB Festival",
+        "location": "Hayward, Wisconsin"
       },
       {
         "month": "September",
@@ -179,6 +177,12 @@
         "dates": "4",
         "event": "Lake Placid UCI World Cup XCO",
         "location": "Lake Placid, New York"
+      },
+      {
+        "month": "September – October",
+        "dates": "TBD",
+        "event": "UCI MTB World Cup Block",
+        "location": "North America"
       }
     ]
   },
@@ -317,6 +321,36 @@
         "race": "US MTB National Championships XCO",
         "category": "UCI Elite Men",
         "date": "July 18"
+      },
+      {
+        "placing": "3",
+        "race": "Downieville Classic XC",
+        "category": "Pro Men",
+        "date": "August 8"
+      },
+      {
+        "placing": "3",
+        "race": "Downieville Classic All Mountain",
+        "category": "Pro Men",
+        "date": "August 9"
+      },
+      {
+        "placing": "4",
+        "race": "CMU Collegiate XCO",
+        "category": "Varsity Men",
+        "date": "August 30"
+      },
+      {
+        "placing": "1",
+        "race": "CU Boulder Collegiate XCC",
+        "category": "Varsity Men",
+        "date": "September 5"
+      },
+      {
+        "placing": "3",
+        "race": "Mines Collegiate XCO",
+        "category": "Varsity Men",
+        "date": "September 13"
       }
     ],
     "2025": [
