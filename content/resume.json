@@ -25,6 +25,14 @@
     },
     {
       "kind": "experience",
+      "logo": "assets/images/about/apple_logo.jpeg",
+      "date": "January – May 2027",
+      "title": "Watch Product Design Intern",
+      "org": "Apple · Cupertino, CA",
+      "bullets": []
+    },
+    {
+      "kind": "experience",
       "logo": "assets/images/about/rockshox-logo-png-transparent.png",
       "date": "January – May 2026",
       "title": "Rear Shock Design Engineering Intern",

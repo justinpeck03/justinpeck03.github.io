@@ -426,6 +426,30 @@
         "race": "Collegiate MTB Nationals Omnium",
         "category": "Collegiate Men Club",
         "date": "October 10"
+      },
+      {
+        "placing": "5",
+        "race": "Boulder Cup C1",
+        "category": "UCI Elite Men",
+        "date": "November 14"
+      },
+      {
+        "placing": "11",
+        "race": "Boulder Cup C2",
+        "category": "UCI Elite Men",
+        "date": "November 15"
+      },
+      {
+        "placing": "7",
+        "race": "Cross of the North Day 1",
+        "category": "Pro Men",
+        "date": "November 21"
+      },
+      {
+        "placing": "5",
+        "race": "Cross of the North Day 2",
+        "category": "Pro Men",
+        "date": "November 22"
       }
     ],
     "2025": [
