@@ -25,6 +25,14 @@ def cover(src, dst, fx=0.5, fy=0.5, q=85):
     x0, y0 = round((nw - TW) * fx), round((nh - TH) * fy)
     im.crop((x0, y0, x0 + TW, y0 + TH)).save(dst, "JPEG", quality=q, optimize=True, progressive=True)
 
+def contain(src, dst, q=85):
+    """Whole image on a white card, for wide CAD renders that cover() would clip."""
+    im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    im = ImageOps.contain(im, (TW, TH), Image.LANCZOS)
+    card = Image.new("RGB", (TW, TH), "white")
+    card.paste(im, ((TW - im.width) // 2, (TH - im.height) // 2))
+    card.save(dst, "JPEG", quality=q, optimize=True, progressive=True)
+
 def esc(s): return html.escape(s, quote=True)
 
 def main():
@@ -41,8 +49,10 @@ def main():
     tpl = open("project.html").read()
     for p in d["projects"]:
         slug, title, cat = p["slug"], p["title"], p["category"]
-        cover(p["images"][0]["src"] if p.get("images") else p["thumbnail"],
-              f"assets/og/og-{slug}.jpg")
+        # "og_fit": "contain" in the JSON keeps the whole image in the card
+        fit = contain if p.get("og_fit") == "contain" else cover
+        fit(p["images"][0]["src"] if p.get("images") else p["thumbnail"],
+            f"assets/og/og-{slug}.jpg")
 
         para = (p.get("paragraphs") or [""])[0].replace("\n", " ").strip()
         if len(para) > 185:

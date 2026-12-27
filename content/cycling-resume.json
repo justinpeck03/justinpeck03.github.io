@@ -83,21 +83,6 @@
     "heading": "Race Calendar - Key Events",
     "events": [
       {
-        "subheading": "2026"
-      },
-      {
-        "month": "September",
-        "dates": "20",
-        "event": "Soldier Hollow UCI World Cup XCO",
-        "location": "Midway, Utah"
-      },
-      {
-        "month": "October",
-        "dates": "4",
-        "event": "Lake Placid UCI World Cup XCO",
-        "location": "Lake Placid, New York"
-      },
-      {
         "subheading": "2027"
       },
       {
@@ -109,8 +94,14 @@
       {
         "month": "February",
         "dates": "6",
-        "event": "Rock Cobler Gravel",
+        "event": "Rock Cobbler Gravel",
         "location": "Bakersfield, California"
+      },
+      {
+        "month": "February",
+        "dates": "13",
+        "event": "24 Hours in the Old Pueblo",
+        "location": "Tucson, Arizona"
       },
       {
         "month": "February",
@@ -127,8 +118,8 @@
       {
         "month": "April",
         "dates": "10",
-        "event": "Grasshopper MTB",
-        "location": "TBD"
+        "event": "US Pro Cup Vail Lake",
+        "location": "Temecula, California"
       },
       {
         "month": "April",
@@ -156,21 +147,33 @@
       },
       {
         "month": "June",
-        "dates": "TBD",
-        "event": "UCI MTB World Cup Block",
-        "location": "Europe"
+        "dates": "13",
+        "event": "Leogang UCI World Cup XCO",
+        "location": "Leogang, Austria"
+      },
+      {
+        "month": "June",
+        "dates": "20",
+        "event": "Les Gets UCI World Cup XCO",
+        "location": "Les Gets, France"
+      },
+      {
+        "month": "July",
+        "dates": "4",
+        "event": "La Thuile UCI World Cup XCO",
+        "location": "La Thuile, Italy"
       },
       {
         "month": "July",
         "dates": "11-18",
-        "event": "US MTB Nationals Marathon and XCO",
+        "event": "US MTB Nationals XCM, XCC and XCO",
         "location": "Roanoke, Virginia"
       },
       {
-        "month": "July",
-        "dates": "31-1",
-        "event": "Downieville Classic",
-        "location": "Downieville, California"
+        "month": "August",
+        "dates": "14",
+        "event": "Leadville 100 MTB",
+        "location": "Leadville, Colorado"
       },
       {
         "month": "August",
@@ -180,15 +183,33 @@
       },
       {
         "month": "September",
-        "dates": "18",
-        "event": "Chequamegon MTB Festival",
-        "location": "Hayward, Wisconsin"
+        "dates": "26",
+        "event": "Soldier Hollow UCI World Cup XCO",
+        "location": "Midway, Utah"
       },
       {
-        "month": "September – October",
+        "month": "October",
+        "dates": "10",
+        "event": "Little Sugar MTB",
+        "location": "Bentonville, Arkansas"
+      },
+      {
+        "month": "October",
+        "dates": "16",
+        "event": "Big Sugar Gravel",
+        "location": "Bentonville, Arkansas"
+      },
+      {
+        "month": "October",
+        "dates": "27-31",
+        "event": "Collegiate MTB Nationals",
+        "location": "Bentonville, Arkansas"
+      },
+      {
+        "month": "November – December",
         "dates": "TBD",
-        "event": "UCI MTB World Cup Block",
-        "location": "North America"
+        "event": "Collegiate MTB & Cyclocross",
+        "location": "Boulder, Colorado"
       }
     ]
   },
@@ -357,6 +378,54 @@
         "race": "Mines Collegiate XCO",
         "category": "Varsity Men",
         "date": "September 13"
+      },
+      {
+        "placing": "39",
+        "race": "Soldier Hollow World Cup XCO",
+        "category": "UCI Elite Men",
+        "date": "September 20"
+      },
+      {
+        "placing": "6",
+        "race": "FLC Collegiate XCC",
+        "category": "Varsity Men",
+        "date": "September 26"
+      },
+      {
+        "placing": "5",
+        "race": "FLC Collegiate XCO",
+        "category": "Varsity Men",
+        "date": "September 27"
+      },
+      {
+        "placing": "47",
+        "race": "Lake Placid World Cup XCO",
+        "category": "UCI Elite Men",
+        "date": "October 4"
+      },
+      {
+        "placing": "3",
+        "race": "Collegiate MTB Nationals XCO",
+        "category": "Collegiate Men Club",
+        "date": "October 9"
+      },
+      {
+        "placing": "2",
+        "race": "Collegiate MTB Nationals DH",
+        "category": "Collegiate Men Club",
+        "date": "October 10"
+      },
+      {
+        "placing": "7",
+        "race": "Collegiate MTB Nationals XCC",
+        "category": "Collegiate Men Club",
+        "date": "October 10"
+      },
+      {
+        "placing": "1",
+        "race": "Collegiate MTB Nationals Omnium",
+        "category": "Collegiate Men Club",
+        "date": "October 10"
       }
     ],
     "2025": [

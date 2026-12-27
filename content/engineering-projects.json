@@ -27,6 +27,8 @@
     {
       "name": "Class Projects",
       "slugs": [
+        "cu-boulder-mcen-5055-advanced-product-design",
+        "cu-boulder-mcen-5045-design-for-manufacturability",
         "uc-berkeley-meche-102b-mechatronics-design",
         "uc-berkeley-meche-130-linkage-synthesis-and-analysis",
         "uc-berkeley-meche-127-composites",
@@ -424,6 +426,125 @@
         {
           "src": "assets/images/engineering/human-powered-vehicle-drivetrain/10.jpg",
           "ar": 1.3333
+        }
+      ]
+    },
+    {
+      "slug": "cu-boulder-mcen-5055-advanced-product-design",
+      "category": "Advanced Product Design",
+      "title": "Smart Bike Light",
+      "thumbnail": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/thumb.jpg",
+      "paragraphs": [
+        "The Advanced Product Design graduate class at CU Boulder teaches the design thinking process through need finding, product requirements, concept generation, and user centered design.",
+        "Our team’s project centered in on a smart light for bicycle commuters. We worked with cyclists throughout the need finding and prototyping stages of this project to get feedback on our concepts. I designed and prototyped a handlebar mounted d-pad controller to allow the rider to ergonomically control the sound and light functions of the device."
+      ],
+      "highlights": [
+        "",
+        "",
+        "Main Device Exploded View",
+        "D-Pad Controller Exploded View"
+      ],
+      "images": [
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/01.jpg",
+          "ar": 1.2751
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/02.jpg",
+          "ar": 2.6738
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/03.jpg",
+          "ar": 1.905
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/04.jpg",
+          "ar": 0.75
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/05.jpg",
+          "ar": 1.811
+        }
+      ],
+      "layout": [
+        {
+          "t": "large",
+          "img": 0
+        },
+        {
+          "t": "text",
+          "p": 0
+        },
+        {
+          "t": "full",
+          "img": 1
+        },
+        {
+          "t": "text",
+          "p": 1
+        },
+        {
+          "t": "row",
+          "img": [
+            2,
+            3
+          ]
+        },
+        {
+          "t": "full",
+          "img": 4
+        }
+      ]
+    },
+    {
+      "slug": "cu-boulder-mcen-5045-design-for-manufacturability",
+      "category": "Design for Manufacturability",
+      "title": "Compact Camp Kitchen",
+      "thumbnail": "assets/images/engineering/cu-boulder-mcen-5045-design-for-manufacturability/thumb.jpg",
+      "og_fit": "contain",
+      "paragraphs": [
+        "The Design for Manufacturing graduate class at CU Boulder teaches the design rules for most manufacturing processes, as well as the guidelines around material selection, economics, and safety.",
+        "For our project, we reverse engineered a camp stove to evaluate the design choices, then redesigned it with DFMA principles. I focused on the design for assembly analysis, with metrics for complexity, functionality, and error proofing. This helped our team optimize the part count to minimize manufacturing and assembly cost."
+      ],
+      "highlights": [
+        "",
+        "Exploded View",
+        "Design for Assembly Analysis"
+      ],
+      "images": [
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5045-design-for-manufacturability/01.jpg",
+          "ar": 2.5031
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5045-design-for-manufacturability/02.jpg",
+          "ar": 1.1675
+        },
+        {
+          "src": "assets/images/engineering/cu-boulder-mcen-5045-design-for-manufacturability/03.jpg",
+          "ar": 1.5468
+        }
+      ],
+      "layout": [
+        {
+          "t": "full",
+          "img": 0
+        },
+        {
+          "t": "text",
+          "p": 0
+        },
+        {
+          "t": "large",
+          "img": 1
+        },
+        {
+          "t": "text",
+          "p": 1
+        },
+        {
+          "t": "full",
+          "img": 2
         }
       ]
     },
