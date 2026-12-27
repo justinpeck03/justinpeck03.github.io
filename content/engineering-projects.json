@@ -463,13 +463,16 @@
         },
         {
           "src": "assets/images/engineering/cu-boulder-mcen-5055-advanced-product-design/05.jpg",
-          "ar": 1.811
+          "ar": 1.2751
         }
       ],
       "layout": [
         {
-          "t": "large",
-          "img": 0
+          "t": "row",
+          "img": [
+            0,
+            4
+          ]
         },
         {
           "t": "text",
@@ -489,10 +492,6 @@
             2,
             3
           ]
-        },
-        {
-          "t": "full",
-          "img": 4
         }
       ]
     },
